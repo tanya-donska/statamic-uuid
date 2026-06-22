@@ -1,0 +1,21 @@
+tabs:
+  main:
+    display: Settings
+    sections:
+      - display: Defaults
+        instructions: 'Default behaviour for every UUID field. Individual fields can override these in their blueprint.'
+        fields:
+          - handle: prefix
+            field:
+              type: text
+              display: 'Default prefix'
+              instructions: 'Optional text prepended to generated IDs, e.g. "POST-".'
+          - handle: format
+            field:
+              type: select
+              display: 'Default format'
+              instructions: 'UUID is a full random identifier (e.g. 9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d). Short ID is 8 characters (e.g. a1b2c3d4).'
+              options:
+                uuid: UUID
+                short: 'Short ID'
+              default: uuid
