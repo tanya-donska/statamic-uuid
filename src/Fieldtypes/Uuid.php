@@ -1,6 +1,6 @@
 <?php
 
-namespace Alexhalchenko\Uuid\Fieldtypes;
+namespace DnskWork\Uuid\Fieldtypes;
 
 use Statamic\Facades\Addon;
 use Statamic\Fields\Fieldtype;
@@ -42,7 +42,7 @@ class Uuid extends Fieldtype
 
     protected function generate(): string
     {
-        $settings = Addon::get('alexhalchenko/uuid')?->settings();
+        $settings = Addon::get('dnsk-work/uuid')?->settings();
 
         $prefix = $this->config('prefix') ?: (string) ($settings?->get('prefix') ?? '');
         $format = $this->config('format') ?: ($settings?->get('format') ?? 'uuid');

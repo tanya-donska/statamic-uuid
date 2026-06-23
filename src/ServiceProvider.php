@@ -1,6 +1,6 @@
 <?php
 
-namespace Alexhalchenko\Uuid;
+namespace DnskWork\Uuid;
 
 use Statamic\Providers\AddonServiceProvider;
 

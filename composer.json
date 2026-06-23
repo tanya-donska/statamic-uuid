@@ -1,8 +1,8 @@
 {
-    "name": "alexhalchenko/uuid",
+    "name": "dnsk-work/uuid",
     "description": "A UUID fieldtype for Statamic that auto-generates a stable, write-once unique ID for entries.",
     "type": "statamic-addon",
-    "version": "1.3.1",
+    "version": "1.3.2",
     "license": "MIT",
     "keywords": [
         "statamic",
@@ -19,7 +19,7 @@
     },
     "authors": [
         {
-            "name": "Tanya Donska"
+            "name": "dnsk.work"
         }
     ],
     "require": {
@@ -28,18 +28,18 @@
     },
     "autoload": {
         "psr-4": {
-            "Alexhalchenko\\Uuid\\": "src"
+            "DnskWork\\Uuid\\": "src"
         }
     },
     "extra": {
         "statamic": {
             "name": "UUID",
             "description": "A UUID fieldtype that auto-generates a stable unique ID for entries.",
-            "developer": "Tanya Donska"
+            "developer": "dnsk.work"
         },
         "laravel": {
             "providers": [
-                "Alexhalchenko\\Uuid\\ServiceProvider"
+                "DnskWork\\Uuid\\ServiceProvider"
             ]
         }
     }
